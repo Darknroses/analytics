@@ -7,6 +7,7 @@ ObanErrorReporter.html
 Plausible.Annotations.Annotation.html
 Plausible.Annotations.html
 Plausible.ApiRequestLog.Entry.html
+Plausible.ApiRequestLog.HourlyUsage.html
 Plausible.ApiRequestLog.html
 Plausible.AssertMatches.html
 Plausible.AsyncInsertRepo.html
@@ -50,6 +51,7 @@ Plausible.Billing.MigrationAudit.ClassicCatalog.html
 Plausible.Billing.MigrationAudit.Subscribers.html
 Plausible.Billing.MigrationAudit.html
 Plausible.Billing.PaddleBilling.Api.html
+Plausible.Billing.PaddleBilling.ImportMapping.html
 Plausible.Billing.PaddleBilling.Migration.html
 Plausible.Billing.PaddleBilling.Subscription.html
 Plausible.Billing.PaddleBilling.SubscriptionEvent.html
@@ -296,8 +298,9 @@ Plausible.Stats.Filters.html
 Plausible.Stats.Funnel.html
 Plausible.Stats.FunnelQuery.Builder.html
 Plausible.Stats.FunnelQuery.DashboardParser.html
-Plausible.Stats.FunnelQuery.LegacyDashboardParams.html
 Plausible.Stats.FunnelQuery.ParsedParams.html
+Plausible.Stats.FunnelQuery.Result.html
+Plausible.Stats.FunnelQuery.Runner.html
 Plausible.Stats.FunnelQuery.html
 Plausible.Stats.Goal.Revenue.html
 Plausible.Stats.Goals.html
@@ -657,8 +660,8 @@ dist/lato-latin-ext-300-normal-VPGGJKJL.woff2
 dist/lato-latin-ext-400-normal-N27NCBWW.woff2
 dist/lato-latin-ext-700-normal-Q2L5DVMW.woff2
 dist/remixicon-NKANDIL5.woff2
-dist/search_data-115F11A6.js
-dist/sidebar_items-D1DBA407.js
+dist/search_data-63064074.js
+dist/sidebar_items-18C70D9D.js
 index.html
 readme.html
 search.html
